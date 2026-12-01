@@ -1,7 +1,7 @@
 import pkg from 'pg';
-import {client}  from pkg;
+const { Client } = pkg;
 
-const database = client({
+const database = new Client({
     user:process.env.DB_USER,
     host:process.env.DB_HOST,
     database:process.env.DB_NAME,
